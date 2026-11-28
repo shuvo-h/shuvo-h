@@ -4,7 +4,7 @@
 
 📍 Khulna, Bangladesh (GMT+6) · **Open to remote roles worldwide, or relocation with visa sponsorship**
 
-[Portfolio](https://shuvo.site) · [LinkedIn](https://www.linkedin.com/in/shuvo-haldar) · [Email](mailto:shuvo.prodev@gmail.com) · [CV (PDF)](https://shuvo.site/Shuvo_Haldar_Fullstack_Developer_CV.pdf)
+[Portfolio](https://shuvo.site) · [LinkedIn](https://www.linkedin.com/in/shuvo-haldar) · [Email](mailto:shuvo.h.work@gmail.com) · [CV (PDF)](https://shuvo.site/Shuvo_Haldar_Fullstack_Developer_CV.pdf)
 
 ## Live products
 - **[iamwithtrees.com](https://iamwithtrees.com)**: my own online exam-prep SaaS, designed and built solo. Microservices in TypeScript/Node.js, PostgreSQL, real-time notifications, AI content moderation, a Next.js web app and two React Native apps.
@@ -24,4 +24,4 @@ TypeScript · React · Next.js · Vue · React Native (Expo) · Node.js (Fastify
 Most of my employer and client work is private under NDA, so it isn't here. Case studies with architecture and key decisions are at **[shuvo.site](https://shuvo.site)**, and I'm happy to do a live code walkthrough for hiring teams.
 
 ## Contact
-📧 [shuvo.prodev@gmail.com](mailto:shuvo.prodev@gmail.com) · 🌐 [shuvo.site](https://shuvo.site) · 💼 [linkedin.com/in/shuvo-haldar](https://www.linkedin.com/in/shuvo-haldar)
+📧 [shuvo.h.work@gmail.com](mailto:shuvo.h.work@gmail.com) · 🌐 [shuvo.site](https://shuvo.site) · 💼 [linkedin.com/in/shuvo-haldar](https://www.linkedin.com/in/shuvo-haldar)
